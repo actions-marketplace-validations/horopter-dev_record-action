@@ -19,7 +19,7 @@ repos:
         stages: [commit-msg]
 
   - repo: https://github.com/jdx/jactionlint
-    rev: baa8d685e2b27ff5821558c9eeabb2051c1da61b  # frozen: v2.4.0
+    rev: 1342457921f4894b882889c5beaa42ff39d417e4  # frozen: v2.7.0
     hooks:
       - id: jactionlint
 
